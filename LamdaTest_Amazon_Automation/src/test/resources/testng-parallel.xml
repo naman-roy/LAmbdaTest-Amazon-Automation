@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    TestNG Suite Configuration
+    - parallel="classes" runs each class in its own thread simultaneously
+    - thread-count="2" opens 2 browsers at the same time (one per test class)
+    - Each thread gets its own WebDriver via ThreadLocal in DriverManager
+-->
+<suite name="Amazon Parallel Test Suite"
+       parallel="classes"
+       thread-count="2"
+       verbose="2">
+    <test name="Amazon Product Tests">
+        <classes>
+            <class name="com.amazon.tests.IPhoneTest"/>
+            <class name="com.amazon.tests.GalaxyTest"/>
+        </classes>
+    </test>
+
+</suite>
